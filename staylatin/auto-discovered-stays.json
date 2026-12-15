@@ -3000,5 +3000,43 @@
     "trip": "https://www.trip.com/hotels/list?keywords=Piedra%20Wasi%20Ecolodge%20Cusco",
     "note": "Official property website; Expedia and Trip.com search links",
     "discoverySource": "OpenStreetMap; official website checked 2026-12-14"
+  },
+  {
+    "id": 191380239,
+    "name": "El Trogón Lodge",
+    "city": "San José, Costa Rica",
+    "country": "Costa Rica",
+    "type": "Boutique hotel",
+    "vibe": "Culture",
+    "desc": "Cloud forest lodge at 2,200 m in Costa Rica's Savegre Valley. Resplendent quetzal sightings, mountain cuisine, and the Río Savegre. Book direct.",
+    "image": "https://trogonlodge.com/media/trogon/home/home-01-tl-0000-1.webp",
+    "imageFallback": "https://trogonlodge.com/media/trogon/home/home-01-tl-0000-1.webp",
+    "tag": "Basic",
+    "tier": "Basic",
+    "tierFeature": "Standard property profile",
+    "website": "https://trogonlodge.com/",
+    "expedia": "https://www.expedia.com/Hotel-Search?destination=El%20Trog%C3%B3n%20Lodge%20San%20Jos%C3%A9",
+    "trip": "https://www.trip.com/hotels/list?keywords=El%20Trog%C3%B3n%20Lodge%20San%20Jos%C3%A9",
+    "note": "Official property website; Expedia and Trip.com search links",
+    "discoverySource": "OpenStreetMap; official website checked 2026-12-15"
+  },
+  {
+    "id": 292237285,
+    "name": "ibis Copacabana Posto 2",
+    "city": "Rio de Janeiro, Brazil",
+    "country": "Brazil",
+    "type": "Boutique hotel",
+    "vibe": "Culture",
+    "desc": "Need a hotel in Rio near the beach, comfortable, and low-cost? Book at ibis RJ Copacabana Posto 2.",
+    "image": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_1293075:4by3?$1024_768$",
+    "imageFallback": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_1293075:4by3?$1024_768$",
+    "tag": "Basic",
+    "tier": "Basic",
+    "tierFeature": "Standard property profile",
+    "website": "https://all.accor.com/hotel/6497/index.en.shtml",
+    "expedia": "https://www.expedia.com/Hotel-Search?destination=ibis%20Copacabana%20Posto%202%20Rio%20de%20Janeiro",
+    "trip": "https://www.trip.com/hotels/list?keywords=ibis%20Copacabana%20Posto%202%20Rio%20de%20Janeiro",
+    "note": "Official property website; Expedia and Trip.com search links",
+    "discoverySource": "OpenStreetMap; official website checked 2026-12-15"
   }
 ]
