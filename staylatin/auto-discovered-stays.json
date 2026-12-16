@@ -3038,5 +3038,43 @@
     "trip": "https://www.trip.com/hotels/list?keywords=ibis%20Copacabana%20Posto%202%20Rio%20de%20Janeiro",
     "note": "Official property website; Expedia and Trip.com search links",
     "discoverySource": "OpenStreetMap; official website checked 2026-12-15"
+  },
+  {
+    "id": 258324908,
+    "name": "Mystic Beach Resort",
+    "city": "Santa Marta, Colombia",
+    "country": "Colombia",
+    "type": "Boutique hotel",
+    "vibe": "Culture",
+    "desc": "Between the sea and the Sierra Nevada, Mystic Beach Resort offers modern villas on untouched, private Caribbean shoreline. Wake to sunlit waves, enjoy",
+    "image": "https://mysticbeach.co/wp-content/uploads/2025/12/og.webp",
+    "imageFallback": "https://mysticbeach.co/wp-content/uploads/2025/12/og.webp",
+    "tag": "Basic",
+    "tier": "Basic",
+    "tierFeature": "Standard property profile",
+    "website": "https://mysticbeach.co/",
+    "expedia": "https://www.expedia.com/Hotel-Search?destination=Mystic%20Beach%20Resort%20Santa%20Marta",
+    "trip": "https://www.trip.com/hotels/list?keywords=Mystic%20Beach%20Resort%20Santa%20Marta",
+    "note": "Official property website; Expedia and Trip.com search links",
+    "discoverySource": "OpenStreetMap; official website checked 2026-12-16"
+  },
+  {
+    "id": 145414225,
+    "name": "Las Qolqas Eco Resort",
+    "city": "Cusco, Peru",
+    "country": "Peru",
+    "type": "Boutique hotel",
+    "vibe": "Culture",
+    "desc": "Looking for a hotel near Machu Picchu? Stay in a safari tent in Ollantaytambo. Las Qolqas includes the transfer to Ollantaytambo train station.",
+    "image": "https://lasqolqas.com/_astro/Jardin-con-carpas-las-qolqas.Duuoz9d4.webp",
+    "imageFallback": "https://lasqolqas.com/_astro/Jardin-con-carpas-las-qolqas.Duuoz9d4.webp",
+    "tag": "Basic",
+    "tier": "Basic",
+    "tierFeature": "Standard property profile",
+    "website": "https://lasqolqas.com/",
+    "expedia": "https://www.expedia.com/Hotel-Search?destination=Las%20Qolqas%20Eco%20Resort%20Cusco",
+    "trip": "https://www.trip.com/hotels/list?keywords=Las%20Qolqas%20Eco%20Resort%20Cusco",
+    "note": "Official property website; Expedia and Trip.com search links",
+    "discoverySource": "OpenStreetMap; official website checked 2026-12-16"
   }
 ]
